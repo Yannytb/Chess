@@ -12,6 +12,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@supabase/supabase-js": "^2.120.0",
     "chess.js": "^1.4.0",
     "react": "^19.2.8",
     "react-dom": "^19.2.8",
@@ -28,5 +29,9 @@
     "tsx": "^4.23.13",
     "typescript": "~6.0.2",
     "vite": "^8.2.2"
+  },
+  "overrides": {
+    "lightningcss": "1.29.2"
   }
 }
+
