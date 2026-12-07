@@ -1,0 +1,192 @@
+﻿src/App.tsx(497,10): error TS6133: 'whiteTime' is declared but its value is never read.
+src/App.tsx(498,10): error TS6133: 'blackTime' is declared but its value is never read.
+src/App.tsx(501,10): error TS6133: 'copied' is declared but its value is never read.
+src/App.tsx(518,10): error TS6133: 'user' is declared but its value is never read.
+src/App.tsx(519,10): error TS6133: 'notice' is declared but its value is never read.
+src/App.tsx(528,9): error TS6133: 'login' is declared but its value is never read.
+src/App.tsx(544,25): error TS2339: Property 'message' does not exist on type 'AuthResponse'.
+src/App.tsx(551,9): error TS6133: 'register' is declared but its value is never read.
+src/App.tsx(567,25): error TS2339: Property 'message' does not exist on type 'AuthResponse'.
+src/App.tsx(574,9): error TS6133: 'logout' is declared but its value is never read.
+src/App.tsx(607,9): error TS6133: 'getThemePreview' is declared but its value is never read.
+src/App.tsx(635,10): error TS6133: 'realtimeStatus' is declared but its value is never read.
+src/App.tsx(642,10): error TS6133: 'botMessage' is declared but its value is never read.
+src/App.tsx(647,10): error TS6133: 'cookieConsentGiven' is declared but its value is never read.
+src/App.tsx(648,10): error TS6133: 'showCookieBanner' is declared but its value is never read.
+src/App.tsx(649,10): error TS6133: 'showCookieModal' is declared but its value is never read.
+src/App.tsx(649,27): error TS6133: 'setShowCookieModal' is declared but its value is never read.
+src/App.tsx(652,10): error TS6133: 'showPrivacyModal' is declared but its value is never read.
+src/App.tsx(652,28): error TS6133: 'setShowPrivacyModal' is declared but its value is never read.
+src/App.tsx(653,10): error TS6133: 'showLegalModal' is declared but its value is never read.
+src/App.tsx(653,26): error TS6133: 'setShowLegalModal' is declared but its value is never read.
+src/App.tsx(654,10): error TS6133: 'showCookiePolicyModal' is declared but its value is never read.
+src/App.tsx(654,33): error TS6133: 'setShowCookiePolicyModal' is declared but its value is never read.
+src/App.tsx(657,22): error TS6133: 'setBoardTheme' is declared but its value is never read.
+src/App.tsx(658,20): error TS6133: 'setPieceSet' is declared but its value is never read.
+src/App.tsx(662,9): error TS6133: 'levelProgress' is declared but its value is never read.
+src/App.tsx(887,9): error TS6133: 'moves' is declared but its value is never read.
+src/App.tsx(925,9): error TS6133: 'reviewBoard' is declared but its value is never read.
+src/App.tsx(926,9): error TS6133: 'reviewMove' is declared but its value is never read.
+src/App.tsx(928,9): error TS6133: 'positionEvaluation' is declared but its value is never read.
+src/App.tsx(965,12): error TS6133: 'insightForMove' is declared but its value is never read.
+src/App.tsx(1314,12): error TS6133: 'handleSquare' is declared but its value is never read.
+src/App.tsx(1375,12): error TS6133: 'newGame' is declared but its value is never read.
+src/App.tsx(1392,12): error TS6133: 'resign' is declared but its value is never read.
+src/App.tsx(1408,12): error TS6133: 'drawByConsent' is declared but its value is never read.
+src/App.tsx(1422,18): error TS6133: 'copyInvite' is declared but its value is never read.
+src/App.tsx(1447,12): error TS6133: 'analyzeGame' is declared but its value is never read.
+src/App.tsx(1513,12): error TS6133: 'saveGameAsVideo' is declared but its value is never read.
+src/App.tsx(1896,12): error TS6133: 'renderHome' is declared but its value is never read.
+src/App.tsx(2130,12): error TS6133: 'renderFooterPanel' is declared but its value is never read.
+src/App.tsx(2485,12): error TS6133: 'renderHub' is declared but its value is never read.
+src/App.tsx(2726,23): error TS2339: Property 'avatarInitials' does not exist on type 'PersistedPlayer'.
+src/App.tsx(2730,27): error TS2339: Property 'name' does not exist on type 'PersistedPlayer'.
+src/App.tsx(2733,26): error TS2339: Property 'username' does not exist on type 'PersistedPlayer'.
+src/App.tsx(2734,25): error TS2339: Property 'joinDate' does not exist on type 'PersistedPlayer'.
+src/App.tsx(2744,31): error TS2339: Property 'country' does not exist on type 'PersistedPlayer'.
+src/App.tsx(2752,48): error TS2345: Argument of type '"account-settings"' is not assignable to parameter of type 'SetStateAction<View>'.
+src/App.tsx(2864,25): error TS2339: Property 'badges' does not exist on type 'PersistedPlayer'.
+src/App.tsx(2865,25): error TS2339: Property 'totalAchievements' does not exist on type 'PersistedPlayer'.
+src/App.tsx(2894,39): error TS2339: Property 'notifications' does not exist on type 'PersistedPlayer'.
+src/App.tsx(2895,34): error TS6133: 'e' is declared but its value is never read.
+src/App.tsx(2906,39): error TS2339: Property 'darkMode' does not exist on type 'PersistedPlayer'.
+src/App.tsx(2907,34): error TS6133: 'e' is declared but its value is never read.
+src/App.tsx(3415,3): error TS1108: A 'return' statement can only be used within a function body.
+src/App.tsx(3572,8): error TS2304: Cannot find name 'activeView'.
+src/App.tsx(3574,12): error TS2304: Cannot find name 'renderHome'.
+src/App.tsx(3616,23): error TS2304: Cannot find name 'setActiveView'.
+src/App.tsx(3633,29): error TS2304: Cannot find name 'currentLevel'.
+src/App.tsx(3651,33): error TS2304: Cannot find name 'levelProgress'.
+src/App.tsx(3658,22): error TS2304: Cannot find name 'stats'.
+src/App.tsx(3663,22): error TS2304: Cannot find name 'levelProgress'.
+src/App.tsx(3670,21): error TS2304: Cannot find name 'setActiveView'.
+src/App.tsx(3689,23): error TS2304: Cannot find name 'setActiveView'.
+src/App.tsx(3714,22): error TS2304: Cannot find name 'stats'.
+src/App.tsx(3757,23): error TS2304: Cannot find name 'setActiveView'.
+src/App.tsx(3771,20): error TS2304: Cannot find name 'stats'.
+src/App.tsx(3771,33): error TS2304: Cannot find name 'stats'.
+src/App.tsx(3771,48): error TS2304: Cannot find name 'stats'.
+src/App.tsx(3780,20): error TS2304: Cannot find name 'completedLessons'.
+src/App.tsx(3789,20): error TS2304: Cannot find name 'result'.
+src/App.tsx(3798,20): error TS2304: Cannot find name 'levelProgress'.
+src/App.tsx(3807,11): error TS2304: Cannot find name 'activeView'.
+src/App.tsx(3813,19): error TS2304: Cannot find name 'result'.
+src/App.tsx(3819,16): error TS2304: Cannot find name 'reviewing'.
+src/App.tsx(3822,21): error TS2304: Cannot find name 'reviewIndex'.
+src/App.tsx(3826,19): error TS2304: Cannot find name 'result'.
+src/App.tsx(3839,22): error TS2304: Cannot find name 'selectedBot'.
+src/App.tsx(3840,25): error TS2304: Cannot find name 'selectedBot'.
+src/App.tsx(3851,24): error TS2304: Cannot find name 'selectedBot'.
+src/App.tsx(3852,30): error TS2304: Cannot find name 'selectedBot'.
+src/App.tsx(3852,52): error TS2304: Cannot find name 'selectedBot'.
+src/App.tsx(3857,24): error TS2304: Cannot find name 'selectedBot'.
+src/App.tsx(3858,30): error TS2304: Cannot find name 'selectedBot'.
+src/App.tsx(3862,22): error TS2304: Cannot find name 'selectedBot'.
+src/App.tsx(3863,23): error TS2304: Cannot find name 'botMessage'.
+src/App.tsx(3865,30): error TS2304: Cannot find name 'botMessage'.
+src/App.tsx(3874,21): error TS2304: Cannot find name 'blackTime'.
+src/App.tsx(3882,53): error TS2304: Cannot find name 'positionEvaluation'.
+src/App.tsx(3882,99): error TS2304: Cannot find name 'positionEvaluation'.
+src/App.tsx(3887,34): error TS2304: Cannot find name 'positionEvaluation'.
+src/App.tsx(3894,34): error TS2304: Cannot find name 'positionEvaluation'.
+src/App.tsx(3899,22): error TS2304: Cannot find name 'positionEvaluation'.
+src/App.tsx(3904,23): error TS2304: Cannot find name 'positionEvaluation'.
+src/App.tsx(3919,53): error TS2304: Cannot find name 'boardTheme'.
+src/App.tsx(3920,20): error TS2304: Cannot find name 'reviewBoard'.
+src/App.tsx(3921,22): error TS7006: Parameter 'line' implicitly has an 'any' type.
+src/App.tsx(3921,28): error TS7006: Parameter 'row' implicitly has an 'any' type.
+src/App.tsx(3923,26): error TS7006: Parameter 'piece' implicitly has an 'any' type.
+src/App.tsx(3923,33): error TS7006: Parameter 'col' implicitly has an 'any' type.
+src/App.tsx(3928,29): error TS2304: Cannot find name 'selected'.
+src/App.tsx(3932,29): error TS2304: Cannot find name 'reviewMove'.
+src/App.tsx(3941,29): error TS2304: Cannot find name 'legalTargets'.
+src/App.tsx(3950,33): error TS2304: Cannot find name 'handleSquare'.
+src/App.tsx(3984,49): error TS2304: Cannot find name 'pieceSet'.
+src/App.tsx(3987,37): error TS7053: Element implicitly has an 'any' type because expression of type 'any' can't be used to index type 'Record<"w" | "b", Record<string, string>>'.
+src/App.tsx(4037,21): error TS2304: Cannot find name 'turn'.
+src/App.tsx(4038,22): error TS2304: Cannot find name 'result'.
+src/App.tsx(4045,21): error TS2304: Cannot find name 'whiteTime'.
+src/App.tsx(4054,26): error TS2304: Cannot find name 'newGame'.
+src/App.tsx(4064,26): error TS2304: Cannot find name 'resign'.
+src/App.tsx(4066,19): error TS2304: Cannot find name 'result'.
+src/App.tsx(4077,26): error TS2304: Cannot find name 'drawByConsent'.
+src/App.tsx(4079,19): error TS2304: Cannot find name 'result'.
+src/App.tsx(4082,18): error TS2304: Cannot find name 'drawOffer'.
+src/App.tsx(4086,20): error TS2304: Cannot find name 'drawOffer'.
+src/App.tsx(4108,14): error TS2304: Cannot find name 'result'.
+src/App.tsx(4111,19): error TS2304: Cannot find name 'result'.
+src/App.tsx(4117,20): error TS2304: Cannot find name 'result'.
+src/App.tsx(4121,20): error TS2304: Cannot find name 'result'.
+src/App.tsx(4127,23): error TS2304: Cannot find name 'setReviewing'.
+src/App.tsx(4130,23): error TS2304: Cannot find name 'setReviewIndex'.
+src/App.tsx(4138,30): error TS2304: Cannot find name 'saveGameAsVideo'.
+src/App.tsx(4145,30): error TS2304: Cannot find name 'newGame'.
+src/App.tsx(4153,14): error TS2304: Cannot find name 'reviewing'.
+src/App.tsx(4158,21): error TS2304: Cannot find name 'setReviewIndex'.
+src/App.tsx(4169,21): error TS2304: Cannot find name 'setReviewIndex'.
+src/App.tsx(4170,24): error TS7006: Parameter 'index' implicitly has an 'any' type.
+src/App.tsx(4182,20): error TS2304: Cannot find name 'reviewMove'.
+src/App.tsx(4184,25): error TS2304: Cannot find name 'reviewMove'.
+src/App.tsx(4186,25): error TS2304: Cannot find name 'insightForMove'.
+src/App.tsx(4187,27): error TS2304: Cannot find name 'reviewMove'.
+src/App.tsx(4188,27): error TS2304: Cannot find name 'reviewIndex'.
+src/App.tsx(4197,21): error TS2304: Cannot find name 'setReviewIndex'.
+src/App.tsx(4198,24): error TS7006: Parameter 'index' implicitly has an 'any' type.
+src/App.tsx(4213,21): error TS2304: Cannot find name 'setReviewIndex'.
+src/App.tsx(4225,38): error TS2304: Cannot find name 'analyzeGame'.
+src/App.tsx(4227,21): error TS2304: Cannot find name 'showNotice'.
+src/App.tsx(4236,21): error TS2304: Cannot find name 'setReviewing'.
+src/App.tsx(4247,16): error TS2304: Cannot find name 'moves'.
+src/App.tsx(4261,17): error TS2304: Cannot find name 'moves'.
+src/App.tsx(4262,20): error TS7006: Parameter 'move' implicitly has an 'any' type.
+src/App.tsx(4262,26): error TS7006: Parameter 'index' implicitly has an 'any' type.
+src/App.tsx(4280,24): error TS2304: Cannot find name 'reviewing'.
+src/App.tsx(4282,28): error TS2304: Cannot find name 'insightForMove'.
+src/App.tsx(4289,29): error TS2304: Cannot find name 'insightForMove'.
+src/App.tsx(4303,14): error TS2304: Cannot find name 'reviewing'.
+src/App.tsx(4304,15): error TS2304: Cannot find name 'reviewMove'.
+src/App.tsx(4309,25): error TS2304: Cannot find name 'insightForMove'.
+src/App.tsx(4310,27): error TS2304: Cannot find name 'reviewMove'.
+src/App.tsx(4311,27): error TS2304: Cannot find name 'reviewIndex'.
+src/App.tsx(4317,24): error TS2304: Cannot find name 'insightForMove'.
+src/App.tsx(4318,25): error TS2304: Cannot find name 'reviewMove'.
+src/App.tsx(4319,25): error TS2304: Cannot find name 'reviewIndex'.
+src/App.tsx(4324,25): error TS2304: Cannot find name 'insightForMove'.
+src/App.tsx(4325,27): error TS2304: Cannot find name 'reviewMove'.
+src/App.tsx(4326,27): error TS2304: Cannot find name 'reviewIndex'.
+src/App.tsx(4335,23): error TS2304: Cannot find name 'insightForMove'.
+src/App.tsx(4336,25): error TS2304: Cannot find name 'reviewMove'.
+src/App.tsx(4337,25): error TS2304: Cannot find name 'reviewIndex'.
+src/App.tsx(4406,26): error TS2304: Cannot find name 'copyInvite'.
+src/App.tsx(4408,18): error TS2304: Cannot find name 'copied'.
+src/App.tsx(4416,9): error TS2304: Cannot find name 'renderHub'.
+src/App.tsx(4430,15): error TS2304: Cannot find name 'setFooterPanel'.
+src/App.tsx(4440,15): error TS2304: Cannot find name 'setFooterPanel'.
+src/App.tsx(4450,15): error TS2304: Cannot find name 'setFooterPanel'.
+src/App.tsx(4460,15): error TS2304: Cannot find name 'setFooterPanel'.
+src/App.tsx(4470,15): error TS2304: Cannot find name 'setFooterPanel'.
+src/App.tsx(4482,8): error TS2304: Cannot find name 'renderFooterPanel'.
+src/App.tsx(4485,8): error TS2304: Cannot find name 'showCookieBanner'.
+src/App.tsx(4485,29): error TS2304: Cannot find name 'cookieConsentGiven'.
+src/App.tsx(4510,17): error TS2304: Cannot find name 'setCookieConsentGiven'.
+src/App.tsx(4511,17): error TS2304: Cannot find name 'setShowCookieBanner'.
+src/App.tsx(4520,17): error TS2304: Cannot find name 'setCookieConsentGiven'.
+src/App.tsx(4521,17): error TS2304: Cannot find name 'setShowCookieBanner'.
+src/App.tsx(4530,17): error TS2304: Cannot find name 'setShowCookieModal'.
+src/App.tsx(4540,8): error TS2304: Cannot find name 'cookieConsentGiven'.
+src/App.tsx(4540,30): error TS2304: Cannot find name 'showCookieModal'.
+src/App.tsx(4550,30): error TS2304: Cannot find name 'setShowCookieModal'.
+src/App.tsx(4580,19): error TS2304: Cannot find name 'setShowCookieModal'.
+src/App.tsx(4589,19): error TS2304: Cannot find name 'setShowCookieModal'.
+src/App.tsx(4600,8): error TS2304: Cannot find name 'showPrivacyModal'.
+src/App.tsx(4604,26): error TS2304: Cannot find name 'setShowPrivacyModal'.
+src/App.tsx(4616,30): error TS2304: Cannot find name 'setShowPrivacyModal'.
+src/App.tsx(4648,62): error TS2304: Cannot find name 'setShowPrivacyModal'.
+src/App.tsx(4653,8): error TS2304: Cannot find name 'showLegalModal'.
+src/App.tsx(4657,26): error TS2304: Cannot find name 'setShowLegalModal'.
+src/App.tsx(4669,30): error TS2304: Cannot find name 'setShowLegalModal'.
+src/App.tsx(4693,62): error TS2304: Cannot find name 'setShowLegalModal'.
+src/App.tsx(4698,8): error TS2304: Cannot find name 'showCookiePolicyModal'.
+src/App.tsx(4702,26): error TS2304: Cannot find name 'setShowCookiePolicyModal'.
+src/App.tsx(4714,30): error TS2304: Cannot find name 'setShowCookiePolicyModal'.
+src/App.tsx(4760,62): error TS2304: Cannot find name 'setShowCookiePolicyModal'.
